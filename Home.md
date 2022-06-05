@@ -17,29 +17,31 @@ For the impatient shift worker.
 ## Using RasterMon code at JLab
 
 At JLab, on the CLON machines, you can find a pre-compiled version in /home/clasrun/Rastermon/bin and the
-libraries in /home/clasrun/Rastermon/lib. To use them, you can do the following:
+libraries in /home/clasrun/Rastermon/lib. There is a script `rastermon.sh` that should be aliases to `rastermon`, and this script
+will setup and run the code. So all you need
+to do start RasterMon is:
 ```shell
-# For tcsh, csh:
-source Rastermon/setup.csh
-# For bash, zsh
-source Rastermon/setup.sh
+rastermon
 ```
 
 You can then start the code and connect to the ET ring on clondaq6 with:
 ```shell
-RasterMon --et --host clondaq6
+rastermon --et --host clondaq6
 ```
 
 Or you can analyze a set of files with:
 
 ```shell
-RasterMon /cache/clas12/rg-c/data/clas_999999/clas_999999.evio.*   # replace with proper file path.
+rastermon /cache/clas12/rg-c/data/clas_999999/clas_999999.evio.*   # replace with proper file path.
 ```
 
 This will run through the set of EVIO files you specify on the commandline. You
 can also use the GUI to select files or switch the ET under the "file" menu.
 
-See ```RasterMon --help``` for details on the commandline options.
+See ```rastermon --help``` for details on the commandline options.
+
+In all of the above commands you can replace `rastermon` with `/home/clasrun/RasterMon/rastermon.sh` if you are using
+a different account than clasrun, or the alias is somehow not working.
 
 ## Running RasterMon
 
