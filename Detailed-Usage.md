@@ -133,12 +133,16 @@ in the `/home/clasrun/raster`, permitting  you to email them, or put them in the
 
 <img alt="Config Dialog of RasterMon" height="700" src="https://github.com/JeffersonLab/RasterMon/wiki/images/config_dialog.png" title="Config Dialog of RasterMon" width="600"/>
 
-Here you will also find the "config" button. This brings up a configuration dialog panel
-where you can control various aspects of the code. All changes on this panel will go in effect immediately.
+In the control buttons area you will also find a "config" button. This brings up a configuration dialog panel
+where you can control various aspects of the code. **All changes on this panel will go in effect immediately.**
 
-A control of note here is the "Window Refresh Rate", usually set for 1 second, which is the update time for
-the histograms. A higher number means less frequent updates. Too low a setting and your window manager will no
-longer be able to keep up.
+At the top area of this panel you will find some controls to change the verbosity of the code. This can be 
+left alone unless you are trying to debug some issue.
+
+Below the debug area is the "Window Refresh Rate", which is usually set for 1 second. This setting 
+controls the the update time for updating the histograms and scope graphs. 
+A higher number means less frequent updates. Too low a setting and your window manager will no
+longer be able to keep up, which may cause problems and can cause a crash.
 
 The other control of note is the "Auto clear rate". This is the time in seconds between all the histograms being
 cleared automatically. The reason for this is that after a long time you can no longer tell if the raster is working
