@@ -3,6 +3,8 @@
 This page goes into more details for the use of RasterMon. It repeats some of the information in the Quick guide 
 on the home page of the wiki.
 
+![Main window of RasterMon](https://github.com/JeffersonLab/RasterMon/wiki/images/main_window.png "Main window of RasterMon")
+
 ## Using RasterMon code at JLab
 
 At Jlab, if you are logged into one of the counting house computers (clon systems), you can run 
@@ -54,6 +56,10 @@ Options:
 Once you have the GUI running, you will find a set of tabs at the top of the screen where you can select
 the different sets of histograms.
 
+Note that for any of the histograms or graphs, you can use the normal ROOT right click (control-click) 
+on the canvas or axis to zoom or set a log or linear y scale. This is a lot easier to do if you pause
+the updating of the display first, or stop the processing of data temporarily.
+
 ### "Raster" Tab
 
 The histograms in the "Raster" tab are, going clockwise, the x, x vs y, y position of the beam,
@@ -71,11 +77,39 @@ they are cut on the pulser bit in the trigger. The result of this cut should be 
 variation in the number of events due to beam interactions with any part of the target, and thus
 it will not show if the beam is too large. It *does* show if the pattern of the beam is correct.
 
-The "scope" tab shows the time evolution of the raster signals. If you "pause"
-or "stop" the program, each of the windows can be zoomed, or logy can be changed, just as with any other
-ROOT histogram in a canvas.
+## "Scope" Tab
+The "scope" tab shows the time evolution of the raw raster signals, similar to what you would see
+on an oscilloscope. If you "pause" or "stop" RasterMon, the window can be zoomed. The *depth*, or the 
+number of events, of the scope graph can be controlled in the `config` dialog panel with the 
+"Scope event buffer depth" setting.
 
-The bottom of the screen has a row of buttons. Hover-over will show you what they do if it isn't clear already.
+Note that the scope tab is not cleared with the "auto clear" timer, but it *is* reset and cleared if you
+push the "Clear" button or "Clear All" button.
+
+![Scope Tab of RasterMon](https://github.com/JeffersonLab/RasterMon/wiki/images/scope_tab.png "Scope Tab of RasterMon")
+
+
+## "Helicity" Tab
+
+This tab shows the state of the beam helicity, similar to mon12, except with a much higher rate of data. 
+
+## "Trigger" Tab
+
+This tab shows the main trigger bits for the data. Each bar on the x axis represent a single bit, from bit 0 to 
+bit 32. If an event has two bits set, then both columns for these bits will be increased by one for that event. 
+The top histogram has all the events in blue, and the events with bit31, the pulser or random data, in red. That
+red histogram is repeated in the bottom histogram to emphasize the y-scale, since bit31 has much less data coming
+in.
+
+
+# Control buttons
+
+The bottom of the screen has a row of buttons to control the program. 
+A "hover-over" will show you what they do if it isn't clear already. 
+
+
+# The Configuration Panel
+
 Here you will also find the "config" button. This brings up a configuration dialog panel
 where you can control various aspects of the code. All changes on this panel will go in effect immediately.
 

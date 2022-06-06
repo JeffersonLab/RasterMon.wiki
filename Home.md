@@ -19,8 +19,8 @@ For the impatient shift worker.
 ## Using RasterMon code at JLab
 
 At JLab, on the CLON machines, you can find a pre-compiled version in /home/clasrun/Rastermon/bin and the
-libraries in /home/clasrun/Rastermon/lib. There is a script `rastermon.sh` that should be aliases to `rastermon`, and this script
-will setup and run the code. So all you need
+libraries in /home/clasrun/Rastermon/lib. There is a script `rastermon.sh` that is aliases to `rastermon`
+for the clasrun account on the clon machines. This script will setup and run the code. So all you need
 to do start RasterMon is:
 ```shell
 rastermon
