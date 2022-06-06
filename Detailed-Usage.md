@@ -101,14 +101,37 @@ The top histogram has all the events in blue, and the events with bit31, the pul
 red histogram is repeated in the bottom histogram to emphasize the y-scale, since bit31 has much less data coming
 in.
 
+![Trigger Tab of RasterMon](https://github.com/JeffersonLab/RasterMon/wiki/images/trigger_tab.png "Trigger Tab of RasterMon")
+
 
 # Control buttons
 
-The bottom of the screen has a row of buttons to control the program. 
-A "hover-over" will show you what they do if it isn't clear already. 
+![Control Bar of RasterMon](https://github.com/JeffersonLab/RasterMon/wiki/images/control_bar_edit.png "Control Area of RasterMon")
 
+The bottom of the screen has a row of buttons to control the program and provides some information on the
+program state, see the annotated image above. A "hover-over", shown for the pause button,
+will show you what they do if it isn't clear already. 
+
+
+## Making Logbook Entries
+
+You can make a logbook entry by pushing the "Log Entry" button. RasterMon will then put a PNG file for each tab in
+the directory `/home/clasrun/raster`, and open a dialog where you can add a message to be put into the logbook.
+The default logbook is HBLog. You can also choose ELog or both. The `Email notify` entry is optional. Here you
+can add the email address of anyone you want to alert about this logbook entry. The "Tag(s)" are currently
+limited to "beamline". Tags are restricted by the CC ops logbook people, and there is no tag for raster. 
+
+Please edit the main area to add information about the run and why you are making this log entry.
+
+When you press `ok` the logbook entry will be made with the images of the tabs as attachments. 
+If you press `cancel`, the  logbook entry will *not* be made, but the PNG files will still remain 
+in the `/home/clasrun/raster`, permitting  you to email them, or put them in the logbook by hand.
+
+![Log Entry of RasterMon](https://github.com/JeffersonLab/RasterMon/wiki/images/logbook_entry.png "Log Entry of RasterMon")
 
 # The Configuration Panel
+
+<img alt="Config Dialog of RasterMon" height="700" src="https://github.com/JeffersonLab/RasterMon/wiki/images/config_dialog.png" title="Config Dialog of RasterMon" width="600"/>
 
 Here you will also find the "config" button. This brings up a configuration dialog panel
 where you can control various aspects of the code. All changes on this panel will go in effect immediately.
@@ -130,17 +153,6 @@ at each update. Too large a number may bog down your window manager, so don't go
 Finally, at the bottom you can change the conversion from RAW FADC250 values to the interpreted values for the
 histograms in the "Raster" tab. Do not change these if you do not know what you are doing. This is part of the
 calibration of the raster program.
-
-## Making Logbook Entries
-
-***Section too be expanded upon.***
-
-You can make a logbook entry by pushing the "Log Entry" button. RasterMon will then put a PNG file for each tab in
-the directory `/home/clasrun/raster`, and open a dialog where you can add a message to be put into the logbook.
-The default logbook is HBLog. You can also choose ELog or both. The `Email notify` entry is optional. When you
-press `ok` the logbook entry will be made with the images of the tabs as attachments. If you press `cancel`, the
-logbook entry will *not* be made, but the PNG files will still remain in the `/home/clasrun/raster`, permitting
-you to email them, or put them in the logbook by hand.
 
 ## Command Line Debug Output
 
