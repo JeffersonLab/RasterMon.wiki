@@ -5,6 +5,8 @@ to monitor other items in the EVIO data stream. The code is developed in such a
 manner that it can keep up with the full data rate on the ET ring. It can handle 
 100kHz on my laptop.
 
+![Main window of RasterMon](https://github.com/JeffersonLab/RasterMon/wiki/images/main_window.png "Main window of RasterMon")
+
 ## Page index
 
 * [Detailed usage](https://github.com/JeffersonLab/RasterMon/wiki/Detailed-Usage)
