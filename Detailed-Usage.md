@@ -158,6 +158,11 @@ Finally, at the bottom you can change the conversion from RAW FADC250 values to 
 histograms in the "Raster" tab. Do not change these if you do not know what you are doing. This is part of the
 calibration of the raster program.
 
+The last row of buttons are "Load", "Save" and "Close". The "Load" button will re-load the values that were last saved
+to the RasterMonConfig.json file, or were loaded from this file at startup. (You can change the file used with
+a command line option.). The "Save" button will save the state of the configure dialog to this file. And "Close" 
+does what you expect, it closes the dialog panel.
+
 ## Command Line Debug Output
 
 There will be some information that gets printed in the terminal where you start RasterMon. Some of this is debugging
