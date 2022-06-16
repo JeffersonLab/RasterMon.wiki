@@ -45,7 +45,9 @@ Options:
 * --etname arg
   * Specify the name of the ET system to connect to. Usually `/et/clasprod`
 * --config arg
-  * Specify a config file, such as `RasterMon/RMConfig.C` to configure tabs and histograms. See below in the Config section.
+  * Specify a config file, such as `RasterMon/RMConfig.C` to configure tabs and histograms. See below the [Expert Level Configuration page](https://github.com/JeffersonLab/RasterMon/wiki/Expert-Level-Configuration)
+* --json arg
+  * Specify which file to use for the config dialog default settings. If not specified, the default 'RasterMonConfig.json' will be used from the current directory, or the home directory. See the [config panel section](https://github.com/JeffersonLab/RasterMon/wiki/Detailed-Usage#the-configuration-panel).
 * --inputfiles arg
   * The `--inputfiles` option adds input files to the list of input files to run through. Note that this argument is implicit, so you can leave it off and just provide the list of input files after all other arguments.
 * --help
